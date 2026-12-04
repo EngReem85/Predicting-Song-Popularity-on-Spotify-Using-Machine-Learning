@@ -1,0 +1,4 @@
+# Office temp files
+~$*
+*.tmp
+__pycache__/
