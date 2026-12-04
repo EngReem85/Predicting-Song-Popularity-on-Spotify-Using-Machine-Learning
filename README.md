@@ -35,9 +35,19 @@ Split: 80% train / 20% test (stratified for classification), features standardiz
 | Logistic Regression | 0.435 | 0.396 |
 | Decision Tree | 0.424 | 0.424 |
 
+<p align="center">
+  <img src="visualizations/regression/regression_performance.png" alt="R² of each regression model" width="49%">
+  <img src="visualizations/classification/classification_performance.png" alt="Accuracy of each classification model" width="49%">
+</p>
+
 **Clustering**: K-Means for k = 2–10; silhouette scores stayed around 0.19–0.21, so the tracks do not form clearly separated groups on these features.
 
 Most important features (Random Forest regressor): duration (0.31), artist (0.19), release year (0.18), track name (0.17), album (0.15).
+
+<p align="center">
+  <img src="visualizations/regression/feature_importance.png" alt="Random Forest feature importance" width="49%">
+  <img src="visualizations/clustering/cluster_pca.png" alt="K-Means clusters projected with PCA" width="49%">
+</p>
 
 ## Findings and limitations
 
